@@ -1,0 +1,10 @@
+corridor_type,efficiency_pct_mean,efficiency_pct_median,efficiency_pct_std,extra_distance_km_mean,extra_distance_km_sum,num_flights
+Gulf/KSA → Europe,42.21,18.09,41.63,1964.4,127686.15,65
+Europe → Gulf/KSA,40.4,25.14,37.55,2148.92,277211.27,129
+East Africa → Europe,34.22,13.61,39.71,3147.22,97563.83,31
+Other,30.48,12.93,35.83,2487.6,4636877.77,1864
+Europe → North Africa,26.98,20.6,26.64,2569.58,238970.63,93
+Europe → East Africa,23.14,13.25,30.72,3486.69,108087.41,31
+North Africa → Gulf/KSA,12.28,6.43,20.52,6066.26,291180.46,48
+Turkey → Gulf/KSA,11.59,4.92,21.05,2831.33,308614.62,109
+Turkey → East Africa,9.77,6.83,10.0,3201.24,44817.3,14

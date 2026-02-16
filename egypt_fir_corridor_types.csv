@@ -1,0 +1,10 @@
+corridor_type,unique_flights,observations
+Other,2326,26756
+North Africa → Gulf/KSA,366,2623
+Europe → Gulf/KSA,226,1065
+Turkey → Gulf/KSA,179,900
+Gulf/KSA → Europe,169,879
+Europe → North Africa,158,611
+East Africa → Europe,67,511
+Europe → East Africa,59,406
+Turkey → East Africa,29,151
